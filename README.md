@@ -30,4 +30,4 @@ SQL, Python, DuckDB, Tableau, Power BI, Excel, LightGBM, Streamlit, MCP
 
 ## Contact
 
-LinkedIn: Yash Sonawane (search LinkedIn for the profile)
+LinkedIn: https://www.linkedin.com/in/yash-sonawane25/
